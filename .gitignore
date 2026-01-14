@@ -1,0 +1,47 @@
+# =========================
+# Python / Virtual Environments
+# =========================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Large or intermediate data (DO NOT COMMIT)
+# =========================
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# =========================
+# Model artifacts (large)
+# =========================
+outputs/models/*
+!outputs/models/.gitkeep
+
+# =========================
+# Figures
+# =========================
+outputs/figures/*
+!outputs/figures/lclu_rf_prediction.tif
+!outputs/figures/.gitkeep
+
+# =========================
+# Logs / temp
+# =========================
+*.log
